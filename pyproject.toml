@@ -61,8 +61,8 @@ s3_storage = [
 
 [dependency-groups]
 dev = [
-  "tox==4.67.16",
-  "tox-uv==1.37.9",
+  "tox==4.67.17",
+  "tox-uv==1.37.10",
 ]
 lint = [
   "ruff==0.17.6",
